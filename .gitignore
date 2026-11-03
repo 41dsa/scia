@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+backend/data/*.db
+backend/runtime/trigger/*
+backend/runtime/running/*
+backend/runtime/result/*
+backend/runtime/data/**
+backend/runtime/logs/*
+backend/runtime/uploads/**
+!backend/runtime/**/.gitkeep
+*.tsbuildinfo
